@@ -11,7 +11,7 @@ pub use instructions::*;
 declare_id!("GFtGWNCTTPvw6Nem59NuWHShewVAgY91DJLWL9MWLhBr");
 
 #[program]
-pub mod anchor_test {
+pub mod anonymous_vote {
     use super::*;
 
     pub fn initialize(ctx: Context<Initialize>) -> Result<()> {

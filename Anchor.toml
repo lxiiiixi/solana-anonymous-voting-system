@@ -7,7 +7,7 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-anchor_test = "GFtGWNCTTPvw6Nem59NuWHShewVAgY91DJLWL9MWLhBr"
+anonymous_vote = "GFtGWNCTTPvw6Nem59NuWHShewVAgY91DJLWL9MWLhBr"
 
 [registry]
 url = "https://api.apr.dev"
