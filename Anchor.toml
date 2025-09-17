@@ -7,11 +7,11 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-anonymous_vote = "GFtGWNCTTPvw6Nem59NuWHShewVAgY91DJLWL9MWLhBr"
+anonymous_vote = "8eJgMzCVGFLexU2H4PTfenBDn7xwz9hEoUKrgNVf6Hfm"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
 cluster = "devnet"
-wallet = "~/.config/solana/id.json"
+wallet = "./keypairs/devnet-wallet-vycHV3Q5Jtx6g8LEsLhV9mDsN4p1xJWhoF6tPpbXvVf.json"
